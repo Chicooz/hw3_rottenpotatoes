@@ -151,6 +151,10 @@ to the development database. Passing an argument will connect you to a different
 database, like <tt>rails dbconsole production</tt>. Currently works for MySQL,
 PostgreSQL and SQLite 3.
 
+== Main Module Documentation
+
+The main module of this application is `Rottenpotatoes`, which is defined in `config/application.rb`. This module is responsible for setting up the application configuration and initializing the Rails application. It includes settings for autoload paths, time zone, locale, asset pipeline, and more. The `Rottenpotatoes::Application` class inherits from `Rails::Application`, which provides the framework for the application lifecycle.
+
 == Description of Contents
 
 The default directory structure of a generated Ruby on Rails application:
