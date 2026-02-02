@@ -151,6 +151,10 @@ to the development database. Passing an argument will connect you to a different
 database, like <tt>rails dbconsole production</tt>. Currently works for MySQL,
 PostgreSQL and SQLite 3.
 
+== Main Module Documentation
+
+The main module of this application is responsible for managing movies, including their creation, editing, and deletion. It provides a web interface for users to interact with the movie database, allowing them to view details about each movie, sort movies by title or release date, and filter movies by rating. The application uses Rails as its framework, with ActiveRecord for database interactions and HAML for view templates.
+
 == Description of Contents
 
 The default directory structure of a generated Ruby on Rails application:
